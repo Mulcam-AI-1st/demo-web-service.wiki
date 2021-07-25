@@ -1,1 +1,1 @@
-e
+[OpenAPI - 매뉴얼](https://www.notion.so/d1b0d72483f846619357c8a0889b65c8#cb2e207b1e994f148e49bdefb8287f9d)
